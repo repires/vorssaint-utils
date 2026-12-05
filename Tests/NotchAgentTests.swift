@@ -23,6 +23,7 @@ enum NotchAgentTests {
         CursorAgentTests.run(suite)
         HarnessReaderContractTests.run(suite)
         antigravityParsing(suite)
+        AntigravityScenarioTests.run(suite)
         timestamps(suite)
         summary(suite)
         AgentUsageSummaryCacheTests.run(suite)
